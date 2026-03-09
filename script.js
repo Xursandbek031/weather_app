@@ -27,6 +27,3 @@ my_form.addEventListener('submit', (e) => {
         .then(data => UI(data))
         .catch(err => weather_info.innerHTML = `<p>${err.message}</p>`)
 })
-
-// ead45831b745968253da7746281a136a
-// const request = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=xonqa&units=metric&appid=ead45831b745968253da7746281a136a`)
